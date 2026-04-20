@@ -1,0 +1,59 @@
+{
+  "id": "5772722cedc2cb3880c42b1a",
+  "title": "Camille Monet and a Child in the Artist’s Garden in Argenteuil",
+  "url": "madame-monet-and-child",
+  "artistUrl": "claude-monet",
+  "artistName": "Monet Claude",
+  "artistId": "57726d83edc2cb3880b488f1",
+  "completitionYear": 1875,
+  "dictionaries": [
+    "57726b51edc2cb3880ad7600",
+    "57726b4eedc2cb3880ad6ee0",
+    "57726bcdedc2cb3880ae733e",
+    "57726b4eedc2cb3880ad6f70"
+  ],
+  "location": "",
+  "period": null,
+  "serie": null,
+  "genres": [
+    "portrait"
+  ],
+  "styles": [
+    "Impressionism"
+  ],
+  "media": [
+    "oil",
+    "canvas"
+  ],
+  "sizeX": 64.7,
+  "sizeY": 55.3,
+  "diameter": null,
+  "galleries": [
+    "Museum of Fine Arts (MFA), Boston, MA, US"
+  ],
+  "tags": [
+    "Lavender",
+    "Flower",
+    "Plant",
+    "spring"
+  ],
+  "description": "Camille, Monet's first wife, is shown with a child in the garden of their house in Argenteuil, near Paris, where they lived between 1872 and 1877. Today, Claude Monet is primarily known as a landscape painter, but in the beginning of his artistic career, he used to concentrate on portraits. No one else appeares in Monet's paintings as often as Camille. In those year, portraits of women were mostly ordered by bourgeois clients, but among progressive painters, the artistic structure became more important than the identity of the portrayed person. The masterly style, the lack of details, and the plainness of the colours led to a completely new directness of expression, independent of the facial gestures of the depicted person. In this picture, the shimmering reds, blues, greens, and white that capture the brilliance of a sun-drenched day are applied with many small brushstrokes, whose varied shapes create the different textures of flowers, grass, and clothing. Meanwhile, the features of the woman are completely indistinct.",
+  "width": 710,
+  "image": "https://uploads0.wikiart.org/images/claude-monet/madame-monet-and-child(1).jpg!Large.jpg",
+  "height": 600,
+  "link": "https://www.wikiart.org/en/claude-monet/madame-monet-and-child",
+  "resized_shape": [
+    470,
+    556
+  ],
+  "original_shape": [
+    600,
+    710
+  ],
+  "varnish_correction": {
+    "method": "gray_world",
+    "a_shift": -3.5437088626970734,
+    "b_shift": 4.812138374406857
+  },
+  "processing_notes": []
+}

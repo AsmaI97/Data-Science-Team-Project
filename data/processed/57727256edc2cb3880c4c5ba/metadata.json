@@ -1,0 +1,50 @@
+{
+  "id": "57727256edc2cb3880c4c5ba",
+  "title": "Water Lily Pond",
+  "url": "water-lily-pond-1",
+  "artistUrl": "claude-monet",
+  "artistName": "Monet Claude",
+  "artistId": "57726d83edc2cb3880b488f1",
+  "completitionYear": 1917,
+  "dictionaries": [
+    "57726b51edc2cb3880ad7600",
+    "57726b4eedc2cb3880ad6e50"
+  ],
+  "location": "",
+  "period": null,
+  "serie": {
+    "id": "57726d83edc2cb3880b48917",
+    "title": "Water Lilies"
+  },
+  "genres": [
+    "flower painting"
+  ],
+  "styles": [
+    "Impressionism"
+  ],
+  "media": [],
+  "sizeX": null,
+  "sizeY": null,
+  "diameter": null,
+  "galleries": [],
+  "tags": [],
+  "description": "",
+  "width": 750,
+  "image": "https://uploads1.wikiart.org/images/claude-monet/water-lily-pond-1.jpg!Large.jpg",
+  "height": 570,
+  "link": "https://www.wikiart.org/en/claude-monet/water-lily-pond-1",
+  "resized_shape": [
+    446,
+    587
+  ],
+  "original_shape": [
+    570,
+    750
+  ],
+  "varnish_correction": {
+    "method": "gray_world",
+    "a_shift": 4.594506535473386,
+    "b_shift": 25.244192175766415
+  },
+  "processing_notes": []
+}

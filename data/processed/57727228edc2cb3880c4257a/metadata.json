@@ -1,0 +1,56 @@
+{
+  "id": "57727228edc2cb3880c4257a",
+  "title": "Haystack at Giverny",
+  "url": "haystack-at-giverny-1886",
+  "artistUrl": "claude-monet",
+  "artistName": "Monet Claude",
+  "artistId": "57726d83edc2cb3880b488f1",
+  "completitionYear": 1886,
+  "dictionaries": [
+    "57726b51edc2cb3880ad7600",
+    "57726b4eedc2cb3880ad6e88",
+    "57726bcdedc2cb3880ae733e",
+    "57726b4eedc2cb3880ad6f70"
+  ],
+  "location": "",
+  "period": null,
+  "serie": null,
+  "genres": [
+    "landscape"
+  ],
+  "styles": [
+    "Impressionism"
+  ],
+  "media": [
+    "oil",
+    "canvas"
+  ],
+  "sizeX": 61.0,
+  "sizeY": 81.0,
+  "diameter": null,
+  "galleries": [
+    "Hermitage Museum, Saint Petersburg, Russia"
+  ],
+  "tags": [
+    "Rural area"
+  ],
+  "description": "",
+  "width": 750,
+  "image": "https://uploads8.wikiart.org/images/claude-monet/haystack-at-giverny-1886.jpg!Large.jpg",
+  "height": 555,
+  "link": "https://www.wikiart.org/en/claude-monet/haystack-at-giverny-1886",
+  "resized_shape": [
+    440,
+    595
+  ],
+  "original_shape": [
+    555,
+    750
+  ],
+  "varnish_correction": {
+    "method": "gray_world",
+    "a_shift": -0.19441940412528425,
+    "b_shift": -1.2809243697478934
+  },
+  "processing_notes": []
+}
